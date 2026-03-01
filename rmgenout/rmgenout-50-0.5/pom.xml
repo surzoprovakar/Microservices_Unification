@@ -1,0 +1,100 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.2.5</version>
+        <relativePath/> <!-- lookup parent from repository -->
+    </parent>
+
+    <groupId>rmgenout</groupId>
+    <artifactId>rmgenout</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>service0</module>
+        <module>service1</module>
+        <module>service2</module>
+        <module>service3</module>
+        <module>service4</module>
+        <module>service5</module>
+        <module>service6</module>
+        <module>service7</module>
+        <module>service8</module>
+        <module>service9</module>
+        <module>service10</module>
+        <module>service11</module>
+        <module>service12</module>
+        <module>service13</module>
+        <module>service14</module>
+        <module>service15</module>
+        <module>service16</module>
+        <module>service17</module>
+        <module>service18</module>
+        <module>service19</module>
+        <module>service20</module>
+        <module>service21</module>
+        <module>service22</module>
+        <module>service23</module>
+        <module>service24</module>
+        <module>service25</module>
+        <module>service26</module>
+        <module>service27</module>
+        <module>service28</module>
+        <module>service29</module>
+        <module>service30</module>
+        <module>service31</module>
+        <module>service32</module>
+        <module>service33</module>
+        <module>service34</module>
+        <module>service35</module>
+        <module>service36</module>
+        <module>service37</module>
+        <module>service38</module>
+        <module>service39</module>
+        <module>service40</module>
+        <module>service41</module>
+        <module>service42</module>
+        <module>service43</module>
+        <module>service44</module>
+        <module>service45</module>
+        <module>service46</module>
+        <module>service47</module>
+        <module>service48</module>
+        <module>service49</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

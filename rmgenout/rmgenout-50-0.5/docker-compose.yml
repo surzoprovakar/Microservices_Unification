@@ -1,0 +1,404 @@
+services:
+    service0:
+        build: ./service0
+        container_name: service0
+        ports:
+        - 8080:8080
+        networks:
+        - spring-boot-network
+
+    service1:
+        build: ./service1
+        container_name: service1
+        ports:
+        - 8081:8081
+        networks:
+        - spring-boot-network
+
+    service2:
+        build: ./service2
+        container_name: service2
+        ports:
+        - 8082:8082
+        networks:
+        - spring-boot-network
+
+    service3:
+        build: ./service3
+        container_name: service3
+        ports:
+        - 8083:8083
+        networks:
+        - spring-boot-network
+
+    service4:
+        build: ./service4
+        container_name: service4
+        ports:
+        - 8084:8084
+        networks:
+        - spring-boot-network
+
+    service5:
+        build: ./service5
+        container_name: service5
+        ports:
+        - 8085:8085
+        networks:
+        - spring-boot-network
+
+    service6:
+        build: ./service6
+        container_name: service6
+        ports:
+        - 8086:8086
+        networks:
+        - spring-boot-network
+
+    service7:
+        build: ./service7
+        container_name: service7
+        ports:
+        - 8087:8087
+        networks:
+        - spring-boot-network
+
+    service8:
+        build: ./service8
+        container_name: service8
+        ports:
+        - 8088:8088
+        networks:
+        - spring-boot-network
+
+    service9:
+        build: ./service9
+        container_name: service9
+        ports:
+        - 8089:8089
+        networks:
+        - spring-boot-network
+
+    service10:
+        build: ./service10
+        container_name: service10
+        ports:
+        - 8090:8090
+        networks:
+        - spring-boot-network
+
+    service11:
+        build: ./service11
+        container_name: service11
+        ports:
+        - 8091:8091
+        networks:
+        - spring-boot-network
+
+    service12:
+        build: ./service12
+        container_name: service12
+        ports:
+        - 8092:8092
+        networks:
+        - spring-boot-network
+
+    service13:
+        build: ./service13
+        container_name: service13
+        ports:
+        - 8093:8093
+        networks:
+        - spring-boot-network
+
+    service14:
+        build: ./service14
+        container_name: service14
+        ports:
+        - 8094:8094
+        networks:
+        - spring-boot-network
+
+    service15:
+        build: ./service15
+        container_name: service15
+        ports:
+        - 8095:8095
+        networks:
+        - spring-boot-network
+
+    service16:
+        build: ./service16
+        container_name: service16
+        ports:
+        - 8096:8096
+        networks:
+        - spring-boot-network
+
+    service17:
+        build: ./service17
+        container_name: service17
+        ports:
+        - 8097:8097
+        networks:
+        - spring-boot-network
+
+    service18:
+        build: ./service18
+        container_name: service18
+        ports:
+        - 8098:8098
+        networks:
+        - spring-boot-network
+
+    service19:
+        build: ./service19
+        container_name: service19
+        ports:
+        - 8099:8099
+        networks:
+        - spring-boot-network
+
+    service20:
+        build: ./service20
+        container_name: service20
+        ports:
+        - 8100:8100
+        networks:
+        - spring-boot-network
+
+    service21:
+        build: ./service21
+        container_name: service21
+        ports:
+        - 8101:8101
+        networks:
+        - spring-boot-network
+
+    service22:
+        build: ./service22
+        container_name: service22
+        ports:
+        - 8102:8102
+        networks:
+        - spring-boot-network
+
+    service23:
+        build: ./service23
+        container_name: service23
+        ports:
+        - 8103:8103
+        networks:
+        - spring-boot-network
+
+    service24:
+        build: ./service24
+        container_name: service24
+        ports:
+        - 8104:8104
+        networks:
+        - spring-boot-network
+
+    service25:
+        build: ./service25
+        container_name: service25
+        ports:
+        - 8105:8105
+        networks:
+        - spring-boot-network
+
+    service26:
+        build: ./service26
+        container_name: service26
+        ports:
+        - 8106:8106
+        networks:
+        - spring-boot-network
+
+    service27:
+        build: ./service27
+        container_name: service27
+        ports:
+        - 8107:8107
+        networks:
+        - spring-boot-network
+
+    service28:
+        build: ./service28
+        container_name: service28
+        ports:
+        - 8108:8108
+        networks:
+        - spring-boot-network
+
+    service29:
+        build: ./service29
+        container_name: service29
+        ports:
+        - 8109:8109
+        networks:
+        - spring-boot-network
+
+    service30:
+        build: ./service30
+        container_name: service30
+        ports:
+        - 8110:8110
+        networks:
+        - spring-boot-network
+
+    service31:
+        build: ./service31
+        container_name: service31
+        ports:
+        - 8111:8111
+        networks:
+        - spring-boot-network
+
+    service32:
+        build: ./service32
+        container_name: service32
+        ports:
+        - 8112:8112
+        networks:
+        - spring-boot-network
+
+    service33:
+        build: ./service33
+        container_name: service33
+        ports:
+        - 8113:8113
+        networks:
+        - spring-boot-network
+
+    service34:
+        build: ./service34
+        container_name: service34
+        ports:
+        - 8114:8114
+        networks:
+        - spring-boot-network
+
+    service35:
+        build: ./service35
+        container_name: service35
+        ports:
+        - 8115:8115
+        networks:
+        - spring-boot-network
+
+    service36:
+        build: ./service36
+        container_name: service36
+        ports:
+        - 8116:8116
+        networks:
+        - spring-boot-network
+
+    service37:
+        build: ./service37
+        container_name: service37
+        ports:
+        - 8117:8117
+        networks:
+        - spring-boot-network
+
+    service38:
+        build: ./service38
+        container_name: service38
+        ports:
+        - 8118:8118
+        networks:
+        - spring-boot-network
+
+    service39:
+        build: ./service39
+        container_name: service39
+        ports:
+        - 8119:8119
+        networks:
+        - spring-boot-network
+
+    service40:
+        build: ./service40
+        container_name: service40
+        ports:
+        - 8120:8120
+        networks:
+        - spring-boot-network
+
+    service41:
+        build: ./service41
+        container_name: service41
+        ports:
+        - 8121:8121
+        networks:
+        - spring-boot-network
+
+    service42:
+        build: ./service42
+        container_name: service42
+        ports:
+        - 8122:8122
+        networks:
+        - spring-boot-network
+
+    service43:
+        build: ./service43
+        container_name: service43
+        ports:
+        - 8123:8123
+        networks:
+        - spring-boot-network
+
+    service44:
+        build: ./service44
+        container_name: service44
+        ports:
+        - 8124:8124
+        networks:
+        - spring-boot-network
+
+    service45:
+        build: ./service45
+        container_name: service45
+        ports:
+        - 8125:8125
+        networks:
+        - spring-boot-network
+
+    service46:
+        build: ./service46
+        container_name: service46
+        ports:
+        - 8126:8126
+        networks:
+        - spring-boot-network
+
+    service47:
+        build: ./service47
+        container_name: service47
+        ports:
+        - 8127:8127
+        networks:
+        - spring-boot-network
+
+    service48:
+        build: ./service48
+        container_name: service48
+        ports:
+        - 8128:8128
+        networks:
+        - spring-boot-network
+
+    service49:
+        build: ./service49
+        container_name: service49
+        ports:
+        - 8129:8129
+        networks:
+        - spring-boot-network
+
+networks:
+    spring-boot-network:
+        driver: bridge

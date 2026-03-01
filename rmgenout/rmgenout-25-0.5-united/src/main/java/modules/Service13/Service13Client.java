@@ -1,0 +1,68 @@
+package modules.Service13;
+import modules.Service15.Service15Api;
+import modules.Service16.Service16Api;
+import modules.Service19.Service19Api;
+import modules.Service20.Service20Api;
+import modules.Service22.Service22Api;
+import modules.Service23.Service23Api;
+import modules.Service24.Service24Api;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+@Component("service13ClientFromService13")
+public class Service13Client {
+    @Autowired
+    Service24Api service24Api;
+
+    @Autowired
+    Service23Api service23Api;
+
+    @Autowired
+    Service22Api service22Api;
+
+    @Autowired
+    Service20Api service20Api;
+
+    @Autowired
+    Service19Api service19Api;
+
+    @Autowired
+    Service16Api service16Api;
+
+    @Autowired
+    Service15Api service15Api;
+
+    public String getService15Names() {
+        String input = service15Api.getService15Names();
+        return input;
+    }
+
+    public String getService16Names() {
+        String input = service16Api.getService16Names();
+        return input;
+    }
+
+    public String getService19Names() {
+        String input = service19Api.getService19Names();
+        return input;
+    }
+
+    public String getService20Names() {
+        String input = service20Api.getService20Names();
+        return input;
+    }
+
+    public String getService22Names() {
+        String input = service22Api.getService22Names();
+        return input;
+    }
+
+    public String getService23Names() {
+        String input = service23Api.getService23Names();
+        return input;
+    }
+
+    public String getService24Names() {
+        String input = service24Api.getService24Names();
+        return input;
+    }
+}

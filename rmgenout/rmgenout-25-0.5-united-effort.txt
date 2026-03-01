@@ -1,0 +1,42 @@
+     100 files
+     200 files
+     300 files
+     398 text files.
+classified 398 files
+     400 files
+     500 files
+     600 files
+     700 files
+     800 files
+     427 text files.
+classified 427 files
+Duplicate file check 398 files (28 known unique)
+ 1:        1 unique file.                          
+Duplicate file check 427 files (53 known unique)
+ 2:        2 unique files.                          
+Counting:  100
+Counting:  200
+Counting:  300
+     171 files ignored.                           
+
+http://cloc.sourceforge.net v 1.64  T=9.20 s (0.1 files/s, 0.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Java
+ same                          175              0              0           5070
+ modified                      198              0              0            624
+ added                          49            372              0           1905
+ removed                        25              0              0            399
+Maven
+ same                            0              0              0              0
+ modified                        0              0              0              0
+ added                           1              5              0             42
+ removed                         0              0              0              0
+-------------------------------------------------------------------------------
+SUM:
+ same                          175              0              0           5070
+ modified                      198              0              0            624
+ added                          50            377              0           1947
+ removed                        25              0              0            399
+-------------------------------------------------------------------------------

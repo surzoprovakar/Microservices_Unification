@@ -1,0 +1,32 @@
+package modules.Service39;
+import modules.Service46.Service46Api;
+import modules.Service48.Service48Api;
+import modules.Service49.Service49Api;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+@Component("service39ClientFromService39")
+public class Service39Client {
+    @Autowired
+    Service49Api service49Api;
+
+    @Autowired
+    Service48Api service48Api;
+
+    @Autowired
+    Service46Api service46Api;
+
+    public String getService46Names() {
+        String input = service46Api.getService46Names();
+        return input;
+    }
+
+    public String getService48Names() {
+        String input = service48Api.getService48Names();
+        return input;
+    }
+
+    public String getService49Names() {
+        String input = service49Api.getService49Names();
+        return input;
+    }
+}

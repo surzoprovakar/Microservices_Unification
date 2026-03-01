@@ -1,0 +1,50 @@
+     100 files
+     200 files
+     300 files
+     400 files
+     500 files
+     600 files
+     650 text files.
+classified 650 files
+     700 files
+     800 files
+     900 files
+    1000 files
+    1100 files
+    1200 files
+    1300 files
+     676 text files.
+classified 676 files
+Duplicate file check 650 files (33 known unique)
+ 1:        1 unique file.                          
+Duplicate file check 676 files (62 known unique)
+ 2:        2 unique files.                          
+Counting:  100
+Counting:  200
+Counting:  300
+Counting:  400
+Counting:  500
+Counting:  600
+     108 files ignored.                           
+
+http://cloc.sourceforge.net v 1.64  T=10.58 s (0.1 files/s, 0.1 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Maven
+ same                            0              0              0              0
+ modified                        0              0              0              0
+ added                           1              5              0             42
+ removed                         0              0              0              0
+Java
+ same                          301              0              0           8346
+ modified                      324              0              0           1128
+ added                          49            624              0           2913
+ removed                        25              0              0            525
+-------------------------------------------------------------------------------
+SUM:
+ same                          301              0              0           8346
+ modified                      324              0              0           1128
+ added                          50            629              0           2955
+ removed                        25              0              0            525
+-------------------------------------------------------------------------------

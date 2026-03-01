@@ -1,0 +1,140 @@
+package modules.Service9;
+import modules.Service10.Service10Api;
+import modules.Service11.Service11Api;
+import modules.Service12.Service12Api;
+import modules.Service13.Service13Api;
+import modules.Service14.Service14Api;
+import modules.Service15.Service15Api;
+import modules.Service16.Service16Api;
+import modules.Service17.Service17Api;
+import modules.Service18.Service18Api;
+import modules.Service19.Service19Api;
+import modules.Service20.Service20Api;
+import modules.Service21.Service21Api;
+import modules.Service22.Service22Api;
+import modules.Service23.Service23Api;
+import modules.Service24.Service24Api;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+@Component("service9ClientFromService9")
+public class Service9Client {
+    @Autowired
+    Service24Api service24Api;
+
+    @Autowired
+    Service23Api service23Api;
+
+    @Autowired
+    Service22Api service22Api;
+
+    @Autowired
+    Service21Api service21Api;
+
+    @Autowired
+    Service20Api service20Api;
+
+    @Autowired
+    Service19Api service19Api;
+
+    @Autowired
+    Service18Api service18Api;
+
+    @Autowired
+    Service17Api service17Api;
+
+    @Autowired
+    Service16Api service16Api;
+
+    @Autowired
+    Service15Api service15Api;
+
+    @Autowired
+    Service14Api service14Api;
+
+    @Autowired
+    Service13Api service13Api;
+
+    @Autowired
+    Service12Api service12Api;
+
+    @Autowired
+    Service11Api service11Api;
+
+    @Autowired
+    Service10Api service10Api;
+
+    public String getService10Names() {
+        String input = service10Api.getService10Names();
+        return input;
+    }
+
+    public String getService11Names() {
+        String input = service11Api.getService11Names();
+        return input;
+    }
+
+    public String getService12Names() {
+        String input = service12Api.getService12Names();
+        return input;
+    }
+
+    public String getService13Names() {
+        String input = service13Api.getService13Names();
+        return input;
+    }
+
+    public String getService14Names() {
+        String input = service14Api.getService14Names();
+        return input;
+    }
+
+    public String getService15Names() {
+        String input = service15Api.getService15Names();
+        return input;
+    }
+
+    public String getService16Names() {
+        String input = service16Api.getService16Names();
+        return input;
+    }
+
+    public String getService17Names() {
+        String input = service17Api.getService17Names();
+        return input;
+    }
+
+    public String getService18Names() {
+        String input = service18Api.getService18Names();
+        return input;
+    }
+
+    public String getService19Names() {
+        String input = service19Api.getService19Names();
+        return input;
+    }
+
+    public String getService20Names() {
+        String input = service20Api.getService20Names();
+        return input;
+    }
+
+    public String getService21Names() {
+        String input = service21Api.getService21Names();
+        return input;
+    }
+
+    public String getService22Names() {
+        String input = service22Api.getService22Names();
+        return input;
+    }
+
+    public String getService23Names() {
+        String input = service23Api.getService23Names();
+        return input;
+    }
+
+    public String getService24Names() {
+        String input = service24Api.getService24Names();
+        return input;
+    }
+}

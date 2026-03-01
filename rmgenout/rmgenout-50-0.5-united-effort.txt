@@ -1,0 +1,73 @@
+     100 files
+     200 files
+     300 files
+     400 files
+     500 files
+     600 files
+     700 files
+     800 files
+     900 files
+    1000 files
+    1100 files
+    1200 files
+    1300 files
+    1400 files
+    1426 text files.
+classified 1426 files
+    1500 files
+    1600 files
+    1700 files
+    1800 files
+    1900 files
+    2000 files
+    2100 files
+    2200 files
+    2300 files
+    2400 files
+    2500 files
+    2600 files
+    2700 files
+    2800 files
+    2900 files
+    1480 text files.
+classified 1480 files
+Duplicate file check 1426 files (44 known unique)
+ 1:        1 unique file.                          
+Duplicate file check 1480 files (86 known unique)
+ 2:        2 unique files.                          
+Counting:  100
+Counting:  200
+Counting:  300
+Counting:  400
+Counting:  500
+Counting:  600
+Counting:  700
+Counting:  800
+Counting:  900
+Counting:  1000
+Counting:  1100
+Counting:  1200
+Counting:  1300
+     321 files ignored.                           
+
+http://cloc.sourceforge.net v 1.64  T=41.65 s (0.0 files/s, 0.0 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+Java
+ same                          664              0              0          18331
+ modified                      712              0              0           2508
+ added                          99           1375              0           6342
+ removed                        50              0              0           1113
+Maven
+ same                            0              0              0              0
+ modified                        0              0              0              0
+ added                           1              5              0             42
+ removed                         0              0              0              0
+-------------------------------------------------------------------------------
+SUM:
+ same                          664              0              0          18331
+ modified                      712              0              0           2508
+ added                         100           1380              0           6384
+ removed                        50              0              0           1113
+-------------------------------------------------------------------------------

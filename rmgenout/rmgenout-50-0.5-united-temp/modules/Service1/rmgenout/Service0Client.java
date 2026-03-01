@@ -1,0 +1,8 @@
+package modules.Service1.rmgenout;
+import org.springframework.web.service.annotation.GetExchange;
+import org.springframework.web.service.annotation.HttpExchange;
+@HttpExchange
+public interface Service0Client {
+    @GetExchange("/service0/names")
+    String getNames();
+}
